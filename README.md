@@ -7,8 +7,8 @@
 - ⚡ Fun fact: ...
   <h1>share my daily interesting idea</h1>
   
-<!---
-Adore-W/Adore-W is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
-
+<p align="center">
+Welcome, the
+<a href="https://github.com/Adore-W" target="_blank"><img src="https://count.getloli.com/@Dream?theme=booru-lewd&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto" alt="Visitor Counter"></a>
+th visitor!
+</p>
